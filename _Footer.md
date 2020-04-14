@@ -1,0 +1,1 @@
+Curated by students of GDAA2020 and [kevinkmcguigan](https://github.com/kevinkmcguigan)
